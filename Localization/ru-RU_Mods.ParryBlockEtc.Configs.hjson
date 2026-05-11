@@ -1,0 +1,108 @@
+ParryConfig: {
+	DisplayName: Настройки парирования и блока
+
+	Juice: {
+		Label: Эффекты и сочность
+		Tooltip: ""
+	}
+
+	Timings: {
+		Label: Тайминги
+		Tooltip: ""
+	}
+
+	WeaponRules: {
+		Label: Правила для оружия
+		Tooltip: ""
+	}
+
+	CoreMechanics: {
+		Label: Основные механики
+		Tooltip: ""
+	}
+
+	Riposte: {
+		Label: Рипост
+		Tooltip: ""
+	}
+
+	Knockback: {
+		Label: Отбрасывание
+		Tooltip: ""
+	}
+
+	Debug: {
+		Label: Отладка
+		Tooltip: ""
+	}
+
+	Combo: {
+		Label: Комбо
+		Tooltip: ""
+	}
+
+	JuiceDescription: Настройте визуальные и тактильные эффекты, такие как хитстоп, тряска экрана и вспышки.
+	TimingsDescription: Настройте временные рамки для окна парирования, откатов и неуязвимости.
+	WeaponRulesDescription: Определите, какие типы оружия и инструментов могут парировать.
+	CoreMechanicsDescription: Настройте фундаментальные элементы игрового процесса, такие как стиль парирования, затраты, награды и правила урона.
+	RiposteDescription: Настройте механику 'рипоста', которая усиливает вашу следующую атаку после парирования в ближнем бою.
+	KnockbackDescription: Управляйте тем, как парирование влияет на импульс игрока и врагов.
+	DebugDescription: Инструменты для разработчиков и для решения проблем с совместимостью.
+	ComboDescription: Настройка системы комбо для вознаграждения за последовательные парирования.
+
+	Shield: {
+		// Tooltip: ""
+		Label: Щит
+	}
+
+	ShieldDescription: Настройка специфических механик парирования щитом, включая смещения и особые правила блокирования.
+}
+
+DebugConfig: {
+	DisplayName: Настройки отладки
+
+	ShowParryHitbox: {
+		Label: Показать хитбокс парирования
+		Tooltip: Отображает визуальное представление хитбокса парирования (линию или круг) в игре. Для тестирования.
+	}
+
+	LogParryAttemptedWeapon: {
+		Label: Логировать оружие при парировании
+		Tooltip: Выводит имя и характеристики оружия, использованного для попытки парирования, в файл client.log. Для отладки совместимости оружия.
+	}
+
+	Tooltip: ""
+}
+
+ReflectionBehavior: {
+	AutoTarget: {
+		Label: Авто-прицел
+		Tooltip: ""
+	}
+
+	TrueReflection: {
+		Label: Истинное отражение
+		Tooltip: ""
+	}
+
+	AimAtMouse: {
+		Label: Прицел мышью
+		Tooltip: ""
+	}
+
+	Tooltip: ""
+}
+
+KnockbackBehavior: {
+	Standard: {
+		Label: Стандартный
+		Tooltip: ""
+	}
+
+	Directional: {
+		Label: Направленный
+		Tooltip: ""
+	}
+
+	Tooltip: ""
+}

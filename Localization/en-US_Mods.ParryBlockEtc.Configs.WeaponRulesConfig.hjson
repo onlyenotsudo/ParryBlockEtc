@@ -1,0 +1,140 @@
+DisplayName: Weapon rules configuration
+
+Headers: {
+	MinimalistMode: Minimalist mode
+	AllowedWeaponClasses: Allowed weapon classes
+	Lists: Weapon lists
+	VisualToggles: Visual toggles
+	GlobalStyle: Global style settings
+}
+
+MinimalistOpacityMin: {
+	Label: Opacity min
+	Tooltip: Sets the minimum opacity for the icon's pulsing effect.
+}
+
+MinimalistOpacityMax: {
+	Label: Opacity max
+	Tooltip: Sets the maximum opacity for the icon's pulsing effect.
+}
+
+MinimalistHover: {
+	Label: Hover
+	Tooltip: If enabled, the icon will gently float up and down.
+}
+
+MinimalistPulse: {
+	Label: Pulse
+	Tooltip: If enabled, the icon will pulse with light.
+}
+
+MinimalistYOffset: {
+	Label: Y-offset
+	Tooltip: Adjusts the vertical position of the icon. Negative values move it down.
+}
+
+RestrictToMeleeOnly: {
+	Label: Restrict to melee only
+	Tooltip:
+		'''
+		If enabled, only melee and true melee weapons can parry.
+		This option overrides the individual toggles for magic, ranged, and summon weapons below.
+		'''
+}
+
+AllowMagicToParry: {
+	Label: Allow magic to parry
+	Tooltip: If enabled, magic weapons can be used to parry.
+}
+
+AllowRangedToParry: {
+	Label: Allow ranged to parry
+	Tooltip: If enabled, ranged weapons can be used to parry.
+}
+
+AllowSummonToParry: {
+	Label: Allow summon to parry
+	Tooltip: If enabled, summoner weapons (whips and staves) can be used to parry.
+}
+
+ForbidPickaxes: {
+	Label: Forbid pickaxes from parrying
+	Tooltip: If enabled, any item that is a pickaxe (pick > 0) cannot be used to parry, even if it deals melee damage.
+}
+
+Blacklist: {
+	Label: Blacklist
+	Tooltip: Items on this list cannot be used to parry.
+}
+
+Whitelist: {
+	Label: Whitelist
+	Tooltip: Items on this list can be used to parry.
+}
+
+StyleOverrides: {
+	Label: Style overrides
+	Tooltip: Define custom visual styles for specific items.
+}
+
+Tooltip: ""
+
+DisableSummonBirdsVisual: {
+	Label: Disable summon birds visual
+	Tooltip:
+		'''
+		Prevents the orbiting birds from being displayed during a summoner 
+		parry. The functional parry hitbox and radius remain active.
+		'''
+}
+
+DisableMagicShieldVisual: {
+	Label: Disable magic shield visual
+	Tooltip:
+		'''
+		Prevents the magical shield particles from being displayed during 
+		a magic parry. The functional parry hitbox and radius remain active.
+		'''
+}
+
+GlobalStyle: {
+	Tooltip: ""
+	Label: Global style
+}
+
+EnableGlobalStyle: {
+	Label: Enable global style
+	Tooltip:
+		'''
+		If enabled, the 'Global Style' selection below will override the visual 
+		appearance of all parries, ignoring weapon-specific defaults.
+		'''
+}
+
+ForbidHammers: {
+	Label: Forbid hammers from parrying
+	Tooltip:
+		'''
+		If enabled, any item that is a hammer (hammer > 0) cannot be 
+		used to parry, even if it deals melee damage
+		'''
+}
+
+ForbidAxes: {
+	Label: Forbid axes from parrying
+	Tooltip:
+		'''
+		If enabled, any item that is an axe (axe > 0) cannot be used 
+		to parry, even if it deals melee damage.
+		'''
+}
+
+AllowSummonStaffsToParry: {
+	Label: Allow summon staffs to parry
+	Tooltip: If enabled, minion and sentry staffs can be used to parry.
+}
+
+AllowWhipsToParry: {
+	Label: Allow whips to parry
+	Tooltip: If enabled, whips can be used to parry.
+}

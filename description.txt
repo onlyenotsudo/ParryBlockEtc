@@ -1,0 +1,1 @@
+Adds a deep, skill-based parry mechanic to nearly any weapon. Time your block to negate damage, reflect projectiles, and unleash devastating counter-attacks. Fully configurable to match your playstyle. Feedback is always welcome!

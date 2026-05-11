@@ -1,0 +1,133 @@
+DisplayName: Juice & effects configuration
+
+Headers: {
+	Hitstop: Hitstop (time freeze)
+	ScalableHitstop: Scalable hitstop from attack power
+	OtherEffects: Other effects
+	Sounds: Sounds
+}
+
+EnableHitstop: {
+	Label: Enable hitstop
+	Tooltip: Freezes the game for a brief moment on a successful parry for dramatic effect.
+}
+
+HitstopDuration: {
+	Label: Hitstop duration
+	Tooltip: The base duration of the hitstop in frames (ticks).
+}
+
+ScaleHitstopWithDamage: {
+	Label: Scale hitstop with damage
+	Tooltip:
+		'''
+		If enabled, hitstop duration will increase based on the parried attack's damage.
+		(i think it would be sweet if parrying stronger attacks cause a longer hit pause)
+		'''
+}
+
+MaxScaledHitstopDuration: {
+	Label: Max scaled hitstop duration
+	Tooltip:
+		'''
+		The maximum hitstop duration in frames (ticks) when scaling is enabled.
+		Prevents the game from freezing for too long from a Calamity boss hit.
+		'''
+}
+
+HitstopDamageScalingFactor: {
+	Label: Hitstop damage scaling factor
+	Tooltip:
+		'''
+		A multiplier that affects how much damage increases the hitstop duration.
+		Formula: Base hitstop + (Square root of damage * this factor)
+		'''
+}
+
+EnableScreenFlash: {
+	Label: Enable screen flash
+	Tooltip: Creates a brief flash of color on the screen on a successful parry.
+}
+
+ScreenFlashIntensity: {
+	Label: Screen flash intensity
+	Tooltip: How bright the screen flash is. 1 is maximum intensity, 0.1 is very subtle.
+}
+
+ScreenFlashColor: {
+	Label: Screen flash color
+	Tooltip: The color of the screen flash. Click to open the color picker.
+}
+
+EnableCameraShake: {
+	Label: Enable camera shake
+	Tooltip: Briefly shakes the camera on a successful parry.
+}
+
+CameraShakeIntensity: {
+	Label: Camera shake intensity
+	Tooltip: How violently the camera shakes. Higher values mean stronger shaking.
+}
+
+ParryAngleDegrees: {
+	Label: Parry angle (degrees)
+	Tooltip: Adjusts the angle of the parry hitbox line in front of the player (for standard weapons).
+}
+
+OffsetX: {
+	Label: Offset X
+	Tooltip: Moves the parry hitbox line left or right relative to the player (for standard weapons).
+}
+
+OffsetY: {
+	Label: Offset Y
+	Tooltip: Moves the parry hitbox line up or down relative to the player (for standard weapons).
+}
+
+EnterStanceSoundIdentifier: {
+	Label: Enter stance sound
+	Tooltip:
+		'''
+		The sound to play when entering the defensive stance.
+		Enter just the filename for vanilla sounds (e.g., Item_1, NPC_Hit_4).
+		For modded sounds, enter the full path (e.g., MyMod/Sounds/MySound).
+		To use the held weapon's sound, type exactly: WEAPON_SOUND
+		'''
+}
+
+Tooltip: ""
+
+SuccessfulParrySoundIdentifier: {
+	Label: Successful parry sound
+	Tooltip:
+		'''
+		The sound played when an attack is successfully parried.
+		Enter just the filename for vanilla sounds (e.g., Item_37, NPC_Hit_1).
+		For modded sounds, enter the full path (e.g., MyMod/Sounds/MySound).
+		'''
+}
+
+RiposteSoundIdentifier: {
+	Tooltip:
+		'''
+		The sound played when a riposte (counter-attack) hits an enemy.
+		Enter just the filename for vanilla sounds (e.g., Item_62).
+		For modded sounds, enter the full path (e.g., MyMod/Sounds/MySound).
+		'''
+	Label: Riposte sound
+}
+
+ShowManaConsumptionText: {
+	Label: Show mana consumption text
+	Tooltip:
+		'''
+		If enabled, displays popup text showing how much mana was consumed by 
+		maintaining a stance or blocking.
+
+		'''
+}
+
+ManaConsumptionTextColor: {
+	Label: Mana consumption text color
+	Tooltip: The color of the popup text shown when mana is consumed.
+}

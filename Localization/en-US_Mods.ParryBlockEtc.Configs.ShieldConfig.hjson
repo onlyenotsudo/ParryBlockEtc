@@ -1,0 +1,223 @@
+Tooltip: ""
+
+Headers: {
+	HandAndShieldOffsets: Hand and shield offsets
+	ShieldPhysics: Shield physics
+	ShieldGeneralSettings: General shield settings
+	ShieldLocalRewards: Shield rewards
+	ShieldLocalKnockback: Shield knockback
+	ShieldLocalTimings: Shield timings
+	ShieldVisuals: Shield visuals
+	ShieldProjectileSettings: Shield projectile settings
+	ShieldLocalStats: Shield stats
+	ShieldSummonerRestrictions: Shield summoner restrictions
+	ShieldToolRestrictions: Shield tool restrictions
+	ShieldAudio: Shield audio
+}
+
+ShieldOffsetY: {
+	Label: Shield offset Y
+	Tooltip: Adjusts the vertical position of the shield sprite.
+}
+
+ShieldOffsetX: {
+	Label: Shield offset X
+	Tooltip: Adjusts the horizontal position of the shield sprite.
+}
+
+HandOffsetY: {
+	Label: Hand offset Y
+	Tooltip: Adjusts the vertical position of the player's hand when holding a shield.
+}
+
+HandOffsetX: {
+	Label: Hand offset X
+	Tooltip: Adjusts the horizontal position of the player's hand when holding a shield.
+}
+
+SlideDuration: {
+	Label: Slide duration
+	Tooltip: How long the slide effect lasts after a shield parry.
+}
+
+SlideFriction: {
+	Label: Slide friction
+	Tooltip: How quickly the slide velocity decays.
+}
+
+SlideKnockbackStrength: {
+	Label: Slide knockback strength
+	Tooltip: The strength of the momentum gained when sliding.
+}
+
+AllowShieldParry: {
+	Label: Allow shield parry
+	Tooltip: If enabled, shields can be used to parry attacks.
+}
+
+EnableShieldParryOnly: {
+	Label: Enable shield parry only
+	Tooltip: If enabled, only shields can perform a parry.
+}
+
+ShieldHealPercentOnParry: {
+	Label: Shield heal percent on parry
+	Tooltip: Percentage of max health restored on a successful shield parry.
+}
+
+ShieldHealOnParry: {
+	Label: Shield heal on parry
+	Tooltip: Flat amount of health restored on a successful shield parry.
+}
+
+ShieldManaOnParry: {
+	Label: Shield mana on parry
+	Tooltip: Flat amount of mana restored on a successful shield parry.
+}
+
+ShieldKnockbackStrength: {
+	Label: Shield knockback strength
+	Tooltip: The knockback applied to enemies on a successful shield parry.
+}
+
+ShieldImmunityFrames: {
+	Label: Shield immunity frames
+	Tooltip: Invincibility frames granted after a successful shield parry.
+}
+
+ShieldParryCooldown: {
+	Label: Shield parry cooldown
+	Tooltip: Cooldown between shield parry attempts.
+}
+
+ShieldParryWindow: {
+	Label: Shield parry window
+	Tooltip: The active frame window for a shield parry.
+}
+
+UseWeaponConfigs: {
+	Label: Use weapon configs
+	Tooltip: If enabled, shield parries will use the individual weapon's timing and reward settings instead of the shield defaults.
+}
+
+ShieldMagicCircleRadius: {
+	Label: Shield magic circle radius
+	Tooltip: The radius of the visual magic circle effect.
+}
+
+DrawShieldMagicCircle: {
+	Label: Draw shield magic circle
+	Tooltip: Whether to draw a magic circle effect during a shield parry.
+}
+
+ShieldProjectileDamageMultiplier: {
+	Label: Shield projectile damage multiplier
+	Tooltip: Damage multiplier for projectiles reflected by a shield.
+}
+
+ShieldReflectionMode: {
+	Label: Shield reflection mode
+	Tooltip: Determines the behavior of projectiles reflected by a shield.
+}
+
+AllowParryWithoutWeapon: {
+	Label: Allow parry without weapon
+	Tooltip: Allows parrying even if no weapon is currently held, using the shield's stats.
+}
+
+ShieldPlayerKnockbackStrength: {
+	Label: Shield player knockback strength
+	Tooltip: Recoil applied to the player on a successful shield parry.
+}
+
+EnableShieldKnockbackOnPlayer: {
+	Label: Enable shield knockback on player
+	Tooltip: If enabled, the player receives recoil from shield parries.
+}
+
+ShieldEnemyKnockbackStrength: {
+	Label: Shield enemy knockback strength
+	Tooltip: Knockback applied to enemies.
+}
+
+EnableShieldKnockbackOnEnemy: {
+	Label: Enable shield knockback on enemy
+	Tooltip: If enabled, enemies are knocked back by shield parries.
+}
+
+ShieldParryDamageMultiplier: {
+	Label: Shield parry damage multiplier
+	Tooltip: Damage multiplier applied to the next attack after a shield parry.
+}
+
+ShieldBlockDamageReduction: {
+	Label: Shield block damage reduction
+	Tooltip: Damage reduction percentage when blocking with a shield outside the parry window.
+}
+
+AllowShieldWithWhip: {
+	Label: Allow shield with whip
+	Tooltip: Allows parrying with a shield while a whip is equipped.
+}
+
+AllowShieldWithSummonStaff: {
+	Label: Allow shield with summon staff
+	Tooltip: Allows parrying with a shield while a summon staff is equipped.
+}
+
+AllowShieldWithHammer: {
+	Label: Allow shield with hammer
+	Tooltip: Allows parrying with a shield while a hammer is equipped.
+}
+
+AllowShieldWithAxe: {
+	Label: Allow shield with axe
+	Tooltip: Allows parrying with a shield while an axe is equipped.
+}
+
+AllowShieldWithPickaxe: {
+	Label: Allow shield with pickaxe
+	Tooltip: Allows parrying with a shield while a pickaxe is equipped.
+}
+
+ShieldParrySound: {
+	Label: Shield parry sound
+	Tooltip:
+		'''
+		The sound played when performing a parry with a shield.
+		Enter a filename (e.g. Item_1) or a full path.
+		'''
+}
+
+DisableGlobalKnockbackImmunity: {
+	Label: Disable global knockback immunity
+	Tooltip:
+		'''
+		If enabled, you will always receive knockback from damage,
+		ignoring accessories like the Cobalt Shield.
+		'''
+}
+
+ShieldManaCost: {
+	Label: Shield mana cost
+	Tooltip:
+		'''
+		Mana cost consumed when attempting a parry using a shield or 
+		the dedicated shield parry keybind.
+		'''
+}
+
+ShieldHitboxOffsetY: {
+	Label: Shield hitbox offset Y
+	Tooltip: Adjusts the vertical position of the parry hitbox relative to the shield sprite.
+}
+
+ShieldHitboxOffsetX: {
+	Label: Shield hitbox offset X
+	Tooltip: Adjusts the horizontal position of the parry hitbox relative to the shield sprite.
+}
+
+ShieldHitboxLength: {
+	Label: Shield hitbox length
+	Tooltip: Sets the reach or length of the active parry detection zone in front of the shield.
+}

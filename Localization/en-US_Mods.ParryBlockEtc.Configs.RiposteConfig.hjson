@@ -1,0 +1,51 @@
+DisplayName: Riposte configuration
+Header: Riposte
+
+EnableRiposte: {
+	Label: Enable riposte
+	Tooltip:
+		'''
+		If enabled, successfully parrying an enemy's body (melee) will charge your next attack.
+		This charged attack, the 'riposte', will deal bonus damage.
+		This does NOT apply to reflected projectiles.
+		'''
+}
+
+RiposteDamageMultiplier: {
+	Label: Riposte damage multiplier (%)
+	Tooltip:
+		'''
+		A percentage multiplier applied to your next attack's damage after a successful melee parry.
+		Example: 150 means your riposte will deal 150% of its normal damage (a 50% bonus).
+		This only affects your own attacks, not reflected projectiles.
+		'''
+}
+
+PreventMinionsFromUsingRiposte: {
+	Label: Prevent minions from using riposte
+	Tooltip: If enabled, attacks from your minions will not consume the riposte charge.
+}
+
+Headers.SummonerBuff: Summoner buff
+
+EnableSummonerBuff: {
+	Label: Enable summoner buff
+	Tooltip: If enabled, successfully parrying will grant a buff that increases minion damage.
+}
+
+SummonerBuffDuration: {
+	Label: Summoner buff duration
+	Tooltip: How long the summoner buff lasts, in seconds. Each successful parry refreshes the duration.
+}
+
+MaxBuffStacks: {
+	Label: Max buff stacks
+	Tooltip: The maximum number of times the summoner buff can stack.
+}
+
+MinionDamageBonusPerStack: {
+	Label: Minion damage bonus per stack
+	Tooltip: The percentage of damage gained by minions for each stack of the buff.
+}
+
+Tooltip: ""

@@ -1,0 +1,129 @@
+Mods: {
+	ParryBlockEtc: {
+		Configs: {
+			ProjectileParryAction: {
+				Reflect: {
+					Label: Отразить
+					Tooltip: Снаряд уничтожается, и вместо него выстреливается новый, дружественный снаряд.
+				}
+
+				Absorb: {
+					Label: Поглотить
+					Tooltip:
+						'''
+						Аннулирует урон от входящего снаряда, позволяя ему безвредно пройти 
+						сквозь вас. Даёт все бонусы успешного парирования (лечение, баффы), 
+						но не создаёт контратаки.
+						'''
+				}
+
+				Disable: {
+					Label: Отключить
+					Tooltip: Снаряды нельзя парировать, и они будут проходить сквозь ваше парирование.
+				}
+
+				Tooltip: ""
+			}
+
+			Common: {
+				Item: Предмет
+				Style: Стиль
+				AngleOffset: Смещение угла
+				AngleOffsetTooltip:
+					'''
+					Смещение вращения (в градусах), применяемое к спрайту оружия во время парирования. 
+					Полезно для коррекции визуального выравнивания оружия в любой стойке.
+					'''
+
+				Styles: {
+					WeaponSprite: Спрайт оружия
+					OrbitingSwords: Вращающиеся мечи
+					MagicShield: Магический щит
+					SummonBirds: Призыв птиц
+					ForceStandardAim: Принудительный стандартный прицел
+					ForceThrustAim: Принудительный колющий прицел
+					ForceBroadside: Принудительный широкий блок
+					SimpleIcon: Простая иконка
+				}
+			}
+
+			OverrideStyleSelection: {
+				WeaponSprite.Tooltip: Отображает спрайт удерживаемого предмета в защитной стойке.
+				OrbitingSwords.Tooltip: Отображает несколько мечей, вращающихся вокруг игрока.
+				MagicShield.Tooltip: Отображает эффект магического щита вокруг игрока.
+				SummonBirds.Tooltip: Отображает несколько птиц, вращающихся вокруг игрока.
+				ForceStandardAim.Tooltip: Заставляет оружие использовать стиль парирования 'Стандартный прицел'.
+				ForceThrustAim.Tooltip: Заставляет оружие использовать стиль парирования 'Колющий прицел'.
+				ForceBroadside.Tooltip: Заставляет оружие использовать стиль парирования 'Широкий блок'.
+				SimpleIcon.Tooltip: Заставляет оружие использовать минималистичную иконку.
+				Tooltip: ""
+			}
+
+			StyleOverrideDefinition: {
+				Tooltip: ""
+				Item.Tooltip: ""
+				StyleSettings.Tooltip: ""
+			}
+
+			ComboDisplayMode: {
+				AboveHead: {
+					Label: Над головой
+					Tooltip: Отображает счетчик прямо над головой вашего персонажа. Автоматически сдвигается вверх, если обнаружен мод ClassUlt.
+				}
+
+				ScreenTop: {
+					Label: Вверху экрана
+					Tooltip: Отображает счетчик в верхней центральной части экрана.
+				}
+
+				Custom: {
+					Label: Свой (Слева)
+					Tooltip: Отображает счетчик в левой части экрана (настраивается через смещения).
+				}
+
+				// Tooltip: ""
+			}
+		}
+
+		CombatText: {
+			Counterattack: Контратака!
+			NoMana: Нет маны!
+			ComboHit: Комбо x{0}!
+			ComboDecay: Комбо -1 (x{0})
+			ComboLost: Комбо прервано!
+			ShieldRequired: Нужен щит!
+		}
+
+		Keybinds: {
+			Parry.DisplayName: Парирование
+			"Reflect Stance.DisplayName": Стойка отражения
+			"Shield Parry.DisplayName": Парирование щитом
+		}
+
+		Buffs: {
+			ParryCooldownDebuff: {
+				DisplayName: Передышка
+				Description: Вы не можете парировать
+			}
+
+			SummonRiposteBuff: {
+				DisplayName: Рипост призывателя
+				Description: Урон миньонов увеличен
+			}
+
+			BrokenStanceDebuff: {
+				DisplayName: Пробитая стойка
+				Description: Ваша защита пробита! Скорость передвижения значительно снижена.
+			}
+		}
+
+		Projectiles: {
+			ReflectedProjectile.DisplayName: Отраженный снаряд
+			ReflectedWaterSphere.DisplayName: Отражённая водная сфера
+			OrbitingSword.DisplayName: Орбитальный меч
+			ParriedDeathray.DisplayName: Парированный лазер смерти
+			ParriedLaserBeam.DisplayName: Парированный лазер
+			ParryFinch.DisplayName: Парирующий зяблик
+		}
+	}
+}

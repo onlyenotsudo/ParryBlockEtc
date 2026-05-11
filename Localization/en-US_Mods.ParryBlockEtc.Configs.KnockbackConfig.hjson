@@ -1,0 +1,62 @@
+DisplayName: Knockback configuration
+
+Headers: {
+	Knockback: Knockback
+	ClassRestrictions: Class restrictions
+}
+
+EnableKnockbackOnEnemy: {
+	Label: Enable knockback on enemy
+	Tooltip: If enabled, parrying an enemy's attack will knock them back.
+}
+
+EnableKnockbackOnPlayer: {
+	Label: Enable knockback on player
+	Tooltip: If enabled, a successful parry will cause a small recoil on your character (ignores cobalt shield etc.).
+}
+
+PlayerKnockbackMode: {
+	Label: Player knockback mode
+	Tooltip:
+		'''
+		Determines how you are knocked back when parrying.
+		Standard: Knocks you left or right away from the enemy.
+		Directional: Knocks you away from the point of impact, allowing you to pogo off enemies.
+		'''
+}
+
+ScaleKnockbackWithDamage: {
+	Label: Scale knockback with damage
+	Tooltip: If enabled, knockback strength is based on the parried attack's damage. Otherwise, it uses the fixed value below.
+}
+
+UseConsistentPogoScaling: {
+	Label: Use consistent pogo scaling
+	Tooltip:
+		'''
+		If enabled, uses an alternative formula for player knockback that makes pogoing on weak enemies easier.
+		Recommended for Directional mode.
+		'''
+}
+
+FixedKnockbackValue: {
+	Label: Fixed knockback strength
+	Tooltip: Determines the knockback strength (1-100) when damage scaling is disabled.
+}
+
+Tooltip: ""
+
+DisableKnockbackForSummon: {
+	Label: Disable knockback for summoner
+	Tooltip: The player will not receive recoil when parrying with summoning weapons.
+}
+
+DisableKnockbackForMagic: {
+	Label: Disable knockback for mage
+	Tooltip: The player will not receive recoil when parrying with magic weapons.
+}
+
+DisableKnockbackForRanged: {
+	Label: Disable knockback for ranger
+	Tooltip: The player will not receive recoil when parrying with ranged weapons.
+}

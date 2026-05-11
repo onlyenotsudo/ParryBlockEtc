@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- Import tModLoader mod properties -->
+  <Import Project="..\tModLoader.targets" />
+
+  <!-- General -->
+  <PropertyGroup>
+    <!-- tModLoader всё равно таргетится в net6.0, жёстко укажем -->
+
+    <!-- На всякий случай, если компилятор всё же попытается ругаться -->
+    <NoWarn>CS1701</NoWarn>
+  </PropertyGroup>
+
+  <!-- References -->
+  <ItemGroup>
+    <!-- Не добавляй Newtonsoft.Json руками, tML сам его подцепит -->
+  </ItemGroup>
+
+</Project>

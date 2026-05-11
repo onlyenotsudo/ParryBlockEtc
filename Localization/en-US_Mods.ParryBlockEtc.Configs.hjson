@@ -1,0 +1,108 @@
+ParryConfig: {
+	DisplayName: Parry & block etc. config
+
+	Juice: {
+		Label: Juice & effects
+		Tooltip: ""
+	}
+
+	Timings: {
+		Label: Timings
+		Tooltip: ""
+	}
+
+	WeaponRules: {
+		Label: Weapon rules
+		Tooltip: ""
+	}
+
+	CoreMechanics: {
+		Label: Core mechanics
+		Tooltip: ""
+	}
+
+	Riposte: {
+		Label: Riposte
+		Tooltip: ""
+	}
+
+	Knockback: {
+		Label: Knockback
+		Tooltip: ""
+	}
+
+	Debug: {
+		Label: Debug options
+		Tooltip: ""
+	}
+
+	Combo: {
+		Label: Combo
+		Tooltip: ""
+	}
+
+	JuiceDescription: Tweak visual and tactile feedback like hitstop, screen shake, and flashes.
+	TimingsDescription: Configure frame data for parry window, cooldowns, and invincibility.
+	WeaponRulesDescription: Define which types of weapons and tools are allowed to parry.
+	CoreMechanicsDescription: Adjust fundamental gameplay elements like parry style, costs, rewards, and damage rules.
+	RiposteDescription: Configure the 'riposte' mechanic, which empowers your next attack after a melee parry.
+	KnockbackDescription: Control how parries affect player and enemy momentum.
+	DebugDescription: Tools for developers and for troubleshooting compatibility.
+	ComboDescription: Configure the combo system to reward consecutive parries.
+
+	Shield: {
+		Tooltip: ""
+		Label: Shield
+	}
+
+	ShieldDescription: Configure shield-specific mechanics, including position offsets and specialized blocking rules.
+}
+
+DebugConfig: {
+	DisplayName: Debug configuration
+
+	ShowParryHitbox: {
+		Label: Show parry hitbox
+		Tooltip: Draws a visual representation of the parry hitbox (line or circle) in-game. For testing purposes.
+	}
+
+	LogParryAttemptedWeapon: {
+		Label: Log parry attempted weapon
+		Tooltip: Prints the name and stats of the weapon used for a parry attempt to the client.log file. For troubleshooting weapon compatibility.
+	}
+
+	Tooltip: ""
+}
+
+ReflectionBehavior: {
+	AutoTarget: {
+		Label: Auto target
+		Tooltip: ""
+	}
+
+	TrueReflection: {
+		Label: True reflection
+		Tooltip: ""
+	}
+
+	AimAtMouse: {
+		Label: Aim at mouse
+		Tooltip: ""
+	}
+
+	Tooltip: ""
+}
+
+KnockbackBehavior: {
+	Standard: {
+		Label: Standard
+		Tooltip: ""
+	}
+
+	Directional: {
+		Label: Directional
+		Tooltip: ""
+	}
+
+	Tooltip: ""
+}

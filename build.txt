@@ -1,0 +1,3 @@
+displayName = Parry, Deflect and Riposte
+author = onlyenot
+version = 0.85

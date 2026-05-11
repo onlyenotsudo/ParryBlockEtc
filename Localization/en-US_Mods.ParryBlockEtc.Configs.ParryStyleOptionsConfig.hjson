@@ -1,0 +1,23 @@
+DisplayName: Parry style options
+
+UseStatic: {
+	Label: Use static style
+	Tooltip: A fixed, non-aimable defensive stance. Your weapon is held in a set position to block incoming attacks.
+}
+
+UseStandardAim: {
+	Label: Use standard aim style
+	Tooltip: Your weapon points at the cursor, while your arm is held perpendicular to your aim.
+}
+
+UseThrustAim: {
+	Label: Use thrust aim style
+	Tooltip: Your arm and weapon form a straight line, pointing directly at the cursor like a spear.
+}
+
+UseBroadsideBlock: {
+	Label: Use broadside block style
+	Tooltip: Your arm aims at the cursor, holding the weapon sideways to create a defensive wall.
+}
+
+Tooltip: ""

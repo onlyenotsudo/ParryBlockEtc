@@ -1,0 +1,120 @@
+Mods: {
+	ParryBlockEtc: {
+		Configs: {
+			ProjectileParryAction: {
+				Reflect: {
+					Label: Reflect
+					Tooltip: The projectile is destroyed and a new, friendly projectile is fired back.
+				}
+
+				Absorb: {
+					Label: Absorb
+					Tooltip: Nullifies the damage from an incoming projectile, allowing it to pass through you harmlessly. Grants all successful parry bonuses (healing, buffs) but does not create a counter-attack.
+				}
+
+				Disable: {
+					Label: Disable
+					Tooltip: Projectiles cannot be parried and will pass through your parry.
+				}
+
+				Tooltip: ""
+			}
+
+			Common: {
+				Item: Item
+				Style: Style
+				AngleOffset: Angle offset
+				AngleOffsetTooltip: A rotational offset (in degrees) applied to the weapon sprite during a parry. Useful for correcting the visual alignment of weapons in any stance.
+
+				Styles: {
+					WeaponSprite: Weapon sprite
+					OrbitingSwords: Orbiting swords
+					MagicShield: Magic shield
+					SummonBirds: Summon birds
+					ForceStandardAim: Force standard aim
+					ForceThrustAim: Force thrust aim
+					ForceBroadside: Force broadside
+					SimpleIcon: Simple icon
+				}
+			}
+
+			OverrideStyleSelection: {
+				WeaponSprite.Tooltip: Displays the held item's sprite in a defensive stance.
+				OrbitingSwords.Tooltip: Displays several swords orbiting the player.
+				MagicShield.Tooltip: Displays a magical shield effect around the player.
+				SummonBirds.Tooltip: Displays several birds orbiting the player.
+				ForceStandardAim.Tooltip: Forces weapon to use the 'Standard Aim' parry style.
+				ForceThrustAim.Tooltip: Forces weapon to use the 'Thrust Aim' parry style.
+				ForceBroadside.Tooltip: Forces weapon to use the 'Broadside Block' parry style.
+				SimpleIcon.Tooltip: Forces weapon to use the minimalist icon.
+				Tooltip: ""
+			}
+
+			StyleOverrideDefinition: {
+				Tooltip: ""
+				Item.Tooltip: ""
+				StyleSettings.Tooltip: ""
+			}
+
+			ComboDisplayMode: {
+				AboveHead: {
+					Label: Above head
+					Tooltip: Displays the counter directly above your character's head. Automatically shifts up if ClassUlt mod is detected.
+				}
+
+				ScreenTop: {
+					Label: Screen top
+					Tooltip: Displays the counter at the top center of the screen.
+				}
+
+				Custom: {
+					Label: Custom (left)
+					Tooltip: Displays the counter on the left side of the screen (customizable via offsets).
+				}
+
+				Tooltip: ""
+			}
+		}
+
+		CombatText: {
+			Counterattack: Counterattack!
+			NoMana: No mana!
+			ComboHit: Combo x{0}!
+			ComboDecay: Combo -1 (x{0})
+			ComboLost: Combo Lost!
+			ShieldRequired: Shield required!
+		}
+
+		Keybinds: {
+			Parry.DisplayName: Parry
+			"Reflect Stance.DisplayName": Reflect stance
+			"Shield Parry.DisplayName": Shield parry
+		}
+
+		Buffs: {
+			ParryCooldownDebuff: {
+				DisplayName: Parry cooldown
+				Description: You cannot parry
+			}
+
+			SummonRiposteBuff: {
+				DisplayName: Summon riposte
+				Description: Minion damage is increased
+			}
+
+			BrokenStanceDebuff: {
+				DisplayName: Broken stance
+				Description: Your guard was broken! Movement speed significantly reduced.
+			}
+		}
+
+		Projectiles: {
+			ReflectedProjectile.DisplayName: Reflected projectile
+			ReflectedWaterSphere.DisplayName: Reflected water sphere
+			OrbitingSword.DisplayName: Orbiting sword
+			ParriedDeathray.DisplayName: Parried deathray
+			ParriedLaserBeam.DisplayName: Parried laser beam
+			ParryFinch.DisplayName: Parry finch
+		}
+	}
+}

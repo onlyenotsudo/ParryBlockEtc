@@ -1,0 +1,239 @@
+DisplayName: Core mechanics configuration
+
+Headers: {
+	ParryStyle: Aimable parry style (melee only)
+	CoreMechanics: Core mechanics
+	UnparryableAttacks: Unparryable attacks
+	ParryRewards: Parry rewards
+	ReflectedHitRewards: Reflected hit rewards
+	RadiusSettings: Radius settings
+	ProgressionScaling: Progression scaling
+	ManaScaling: Mana scaling logic
+	ReflectStanceSettings: Reflect stance settings
+	InteractionSafety: Interaction safety
+}
+
+ParryStyleOptions: {
+	Label: Aimable parry style
+	Tooltip: ""
+}
+
+ManaCost: {
+	Label: Mana cost
+	Tooltip: The amount of mana consumed to initiate a parry attempt.
+}
+
+ManaOnParry: {
+	Label: Mana restored on parry
+	Tooltip: The amount of mana restored upon a successful parry. Set to 0 to disable this feature.
+}
+
+HealOnParry: {
+	Label: Heal on parry
+	Tooltip: The amount of health restored upon a successful parry. Set to 0 to disable this feature.
+}
+
+HealOnParryPercent: {
+	Label: Heal on parry percent
+	Tooltip: Restores a percentage of your maximum health upon a successful parry.
+}
+
+BlockDamageReduction: {
+	Label: Block damage reduction (%)
+	Tooltip: The percentage of damage reduced when blocking an attack (after the parry window has closed).
+}
+
+ParryDamageMultiplier: {
+	Label: Parry damage multiplier (%)
+	Tooltip: A percentage multiplier applied to the enemy's contact damage when successfully parried.
+}
+
+ProjectileParryMode: {
+	Label: Projectile parry mode
+	Tooltip: Determines what happens when you successfully parry a projectile.
+}
+
+ProjectileReflectionMode: {
+	Label: Projectile reflection mode
+	Tooltip:
+		'''
+		Determines where reflected projectiles will fly.
+		Auto target: Flies towards the nearest enemy or your cursor.
+		True reflection: Reverses the projectile's velocity (pong style).
+		Aim at mouse: Flies directly towards your mouse cursor.
+		'''
+}
+
+ResetCooldownOnSuccess: {
+	Label: Reset cooldown on success
+	Tooltip: If enabled, a successful parry will instantly reset the parry cooldown.
+}
+
+ParryContactWithWeapon: {
+	Label: Parry contact with weapon
+	Tooltip: If enabled, you can parry melee enemies by touching them with your weapon's hitbox during a parry.
+}
+
+EnableUnparryableAttacks: {
+	Label: Enable unparryable attacks
+	Tooltip: If enabled, extremely high-damage attacks cannot be parried.
+}
+
+UnparryableDamageThreshold: {
+	Label: Unparryable damage threshold (%)
+	Tooltip: The percentage of your max health an attack must exceed to be considered unparryable.
+}
+
+Tooltip: ""
+
+ManaOnReflectedHit: {
+	Label: Mana on reflected hit
+	Tooltip: How much mana to restore when a reflected projectile hits an enemy.
+}
+
+HealOnReflectedHit: {
+	Label: Heal on reflected hit
+	Tooltip: How much health to restore when a reflected projectile hits an enemy.
+}
+
+HealOnReflectedHitPercent: {
+	Label: Heal on reflected hit (%)
+	Tooltip: Percentage of max health to restore when a reflected projectile hits an enemy.
+}
+
+MagicParryRadius: {
+	Label: Magic parry radius
+	Tooltip: Sets the logical parry radius for magic weapons in blocks.
+}
+
+SummonParryRadius: {
+	Label: Summon parry radius
+	Tooltip: Sets the logical parry radius for summoning staves in blocks. The number of orbiting entities scales with this value.
+}
+
+ProgressionDamageBonusPercent: {
+	Tooltip:
+		'''
+		How much extra damage you gain for each defeated boss.
+		This bonus is additive (e.g., 2 bosses at 25% = +50% total damage).
+		'''
+	Label: Damage bonus per boss (%)
+}
+
+ManualBossDefeatCount: {
+	Tooltip:
+		'''
+		Manually enter how many bosses you have defeated.
+		Used to scale parry and riposte damage as you progress through the game.
+		'''
+	Label: Bosses defeated
+}
+
+MaxScaledMana: {
+	Label: Max scaled mana limit
+	Tooltip:
+		'''
+		The maximum amount of mana that can be restored in 
+		a single parry (does not limit drain).
+		'''
+}
+
+ScalingManaCoefficient: {
+	Label: Damage coefficient (%)
+	Tooltip:
+		'''
+		Percentage of incoming damage converted to mana. 
+		Use negative values to drain mana based on damage.
+		Formula: Base + (Damage * Coefficient / 100)
+		'''
+}
+
+ScalingManaBase: {
+	Label: Base mana value
+	Tooltip:
+		'''
+		The flat amount of mana added (or subtracted) in 
+		the formula. Can be negative.
+		'''
+}
+
+EnableManaScaling: {
+	Label: Enable advanced mana scaling
+	Tooltip:
+		'''
+		If enabled, mana restoration depends on incoming 
+		damage and the formula below.
+		'''
+}
+
+BrokenStanceDuration: {
+	Label: Broken stance duration
+	Tooltip: How long (in ticks) the Broken Stance debuff lasts. 60 ticks = 1 second.
+}
+
+ApplyBrokenStanceOnFailure: {
+	Label: Apply 'Broken Stance' on failure
+	Tooltip:
+		'''
+		If enabled, failing to parry an unparryable attack will
+		apply a debuff instead of dealing full damage immediately.
+		'''
+}
+
+MeleeParryRadius: {
+	Label: Melee parry radius
+	Tooltip:
+		'''
+		Sets the logical parry radius for melee weapons in blocks
+		when using a radial visual style (e.g. Orbiting Swords).
+		'''
+}
+
+PreventDamageOnBrokenStance: {
+	Label: Prevent damage on Broken stance
+	Tooltip: If enabled, you will not take damage when your stance is broken by an unparryable attack.
+}
+
+AllowStanceWithoutMana: {
+	Label: Allow stance without mana
+	Tooltip:
+		'''
+		If enabled, you can still enter the defensive stance to block 
+		damage even if you don't have enough mana for a parry.
+		'''
+}
+
+EnableReflectStanceManaCost: {
+	Label: Reflect stance mana cost
+	Tooltip: If enabled, each projectile reflected while in this stance will consume mana.
+}
+
+ReflectStanceManaDrain: {
+	Label: Mana cost per reflection
+	Tooltip: The amount of mana consumed for every single projectile reflected.
+}
+
+InteractionSafetyAutoDisable: {
+	Label: Combat auto-bypass
+	Tooltip:
+		'''
+		Automatically disables interaction safety if a boss is active 
+		or an enemy is within 1500 pixels. Prevents failed parry 
+		attempts due to accidental object interaction during combat.
+		'''
+}
+
+InteractionSafetyForceDisable: {
+	Label: Permanent safety disable
+	Tooltip:
+		'''
+		Completely removes all interaction safety checks. 
+		Allows entering parry stance even when the cursor 
+		is hovering over chests, NPCs, or other interactable objects.
+		'''
+}
+
+ReflectDamageMultiplier: {
+	Label: Reflect damage multiplier (%)
+	Tooltip: A percentage multiplier applied to a projectile's damage when it is successfully reflected.
+}

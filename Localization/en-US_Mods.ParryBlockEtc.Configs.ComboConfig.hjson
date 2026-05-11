@@ -1,0 +1,87 @@
+Header: Combo System
+
+EnableComboSystem: {
+	Label: Enable combo system
+	Tooltip: If enabled, successful consecutive parries will build up a combo meter.
+}
+
+MaxCombo: {
+	Label: Max combo
+	Tooltip: The maximum number of combo stacks you can accumulate.
+}
+
+ComboTimerDuration: {
+	Label: Combo timer duration
+	Tooltip: How long (in frames) the combo lasts before decaying by 1 stack.
+}
+
+DamageScalingPerCombo: {
+	Label: Damage scaling per combo (%)
+	Tooltip: Percentage of bonus damage (additive) applied to reflections and ripostes per combo stack.
+}
+
+RewardScalingPerCombo: {
+	Label: Reward scaling per combo (%)
+	Tooltip: Percentage of bonus resource recovery (Health/Mana) applied per combo stack.
+}
+
+LossOnWhiff: {
+	Label: Lose combo on miss
+	Tooltip: If enabled, missing a parry (pressing the button without parrying anything) will reset the combo to 0.
+}
+
+Tooltip: ""
+
+LoseAllOnDecay: {
+	Label: Lose all on decay
+	Tooltip: If enabled, the entire combo stack will be reset to zero when the timer expires, instead of decreasing by one stack.
+}
+
+HorizontalOffset: {
+	Label: Horizontal offset (X)
+	Tooltip: Adjusts the horizontal position of the combo counter UI. Negative moves left, positive moves right.
+}
+
+VerticalOffset: {
+	Label: Vertical offset (Y)
+	Tooltip: Adjusts the vertical position of the combo counter UI. Negative moves up, positive moves down.
+}
+
+ComboDisplayMode: {
+	Label: Counter position
+	Tooltip: Determines where the combo counter UI is displayed on the screen.
+}
+
+ShowComboUI: {
+	Label: Show combo counter UI
+	Tooltip: Displays a permanent combo counter on the screen.
+}
+
+Headers.UI: UI Settings
+
+PreventComboLossOnDamage: {
+	Label: Prevent combo loss on damage
+	Tooltip: If enabled, taking damage will not reset your combo stack to zero.
+}
+
+ComboTextColor: {
+	Label: Combo text color
+	Tooltip: The color of the combo counter UI and popup text.
+}
+
+ShowComboCombatText: {
+	Label: Show combo popup text
+	Tooltip: Displays floating combat text (e.g., "Combo x5!") when gaining stacks.
+}
+
+DisplayMode.Tooltip: ""
+
+MaxComboTextColor: {
+	Label: Max combo text color
+	Tooltip: The color of the combo counter when maximum stacks are reached.
+}
+
+MinComboForText: {
+	Label: Minimum combo for text
+	Tooltip: The combo counter UI and popup text will only appear after reaching this combo count.
+}

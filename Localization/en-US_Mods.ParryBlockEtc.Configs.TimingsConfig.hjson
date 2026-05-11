@@ -1,0 +1,18 @@
+DisplayName: Timings configuration
+
+ParryWindow: {
+	Label: Parry window
+	Tooltip: The number of frames (ticks) after pressing the key during which you can successfully parry.
+}
+
+ParryCooldown: {
+	Label: Parry cooldown
+	Tooltip: The number of frames (ticks) you must wait after a parry attempt before you can try again.
+}
+
+ImmunityFramesOnSuccess: {
+	Label: Immunity frames on success
+	Tooltip: The number of frames (ticks) of invincibility you receive after a successful parry.
+}
+
+Tooltip: ""
